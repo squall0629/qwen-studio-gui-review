@@ -1,5 +1,7 @@
 # Qwen Studio GUI 视觉与交互验收审计
 
+> **第二轮状态（2026-12-22，HEAD `2bab602`）**：本审计中的 3 个 P1 与全部 P2/P3 已修复并完成浅色/深色第二轮验收，修复映射、测试与截图见 [ROUND2_REPORT.md](ROUND2_REPORT.md) 与 `round2/`。以下保留第一轮原始审计记录。
+
 日期：2026-12-22  
 审查对象：最新 `master` 工作区中的 Qwen Studio（`work/qwen_studio.py` + `work/qwen_studio_assets/`），后端为隔离运行的 FastSD 服务（`127.0.0.1:8098`，临时工作区与临时 results）。  
 审查方式：真实启动 Studio 与 FastSD 后端，使用 Playwright Chromium 真实操作、截图、录屏；结合前端 CSS/JS 与后端接口定位可复现问题。未修改业务代码。

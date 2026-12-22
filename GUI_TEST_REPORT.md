@@ -1,5 +1,7 @@
 # Qwen Studio GUI 验收测试报告
 
+> **第二轮补充（2026-12-22，HEAD `2bab602`）**：修复 3 个 P1 与 P2/P3 后重新采集浅色 + 深色各 16 页主截图与 8 张响应式截图，全量 pytest `411 passed, 2 warnings`，定向测试 `16 passed`，两套主题均无 JS 错误。详见 [ROUND2_REPORT.md](ROUND2_REPORT.md) 与 `round2/`。以下为第一轮原始记录。
+
 日期：2026-12-22  
 代码基线：`C:\Data\SD`，分支 `master`，HEAD `54878bc`（测试阶段未修改业务代码）。  
 审查目录：`docs/FINAL_GUI_REVIEW/`
